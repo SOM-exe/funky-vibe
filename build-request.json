@@ -1,0 +1,100 @@
+{
+  "kind": "build_request",
+  "title": "Funky-styled website with advanced UX",
+  "projectName": "Funky Vibe",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Apply a bold, funky visual theme across the entire site: use a vibrant, high-contrast color palette (e.g., electric yellow, neon coral, deep charcoal, off-white), expressive display typography with personality, irregular or asymmetric layout sections, and playful decorative elements such as blobs, gradients, or geometric shapes. The style must be consistent across all pages and components.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "create a website that is funky in style"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The color palette uses at least 3 vivid, non-blue/purple accent colors consistently",
+        "Typography uses at least one display/expressive font for headings",
+        "Decorative shapes or gradient blobs appear on at least two sections",
+        "Layout includes at least one asymmetric or offset section"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement advanced UX patterns including: smooth scroll-triggered entrance animations for sections and cards, hover micro-interactions on buttons and interactive elements (scale, glow, or color shift), a sticky navigation bar that changes style on scroll (e.g., background opacity or border appears), and clear visual feedback on all interactive controls.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "advanced in ux"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Sections animate in on scroll (fade, slide, or reveal effect)",
+        "Buttons and cards have visible hover micro-interactions",
+        "Navigation bar changes appearance after the user scrolls past the hero section",
+        "All clickable elements have active/focus states"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Build a multi-section landing page structure with: a full-viewport hero section with a bold headline, subheading, and call-to-action button; a features or highlights section with icon cards; an about or manifesto section; and a footer with navigation links.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "create a website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section occupies full viewport height with headline, subheadline, and CTA",
+        "Features/highlights section displays at least 3 cards",
+        "About/manifesto section is present with descriptive copy",
+        "Footer contains navigation links"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Generate and render a hero background illustration and a logo mark as static assets displayed in the app. Place all generated images in frontend/public/assets/generated.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "funky in style"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays the generated background illustration",
+        "Logo mark is displayed in the navigation bar",
+        "Images load from frontend/public/assets/generated"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not use blue or purple as primary accent colors",
+    "All frontend logic must remain in the React/TypeScript frontend; no backend state required for styling or UX"
+  ],
+  "nonGoals": [
+    "User authentication or login flows",
+    "Backend data persistence",
+    "E-commerce or payment features",
+    "Multi-language support"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Abstract funky hero background with vibrant electric yellow, neon coral, and deep charcoal blobs and geometric shapes on a dark canvas (hero-bg.dim_1440x900.png)",
+      "Bold abstract logomark with an energetic, playful feel using electric yellow and neon coral on a transparent background (logo-mark.dim_256x256.png)"
+    ],
+    "edits": []
+  }
+}

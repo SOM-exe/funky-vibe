@@ -1,0 +1,18 @@
+{
+  "frontend/src/index.css": "Global styles with funky OKLCH color system (electric yellow, neon coral, deep charcoal, lime, magenta), Google Fonts imports (Syne, Space Grotesk, Space Mono), blob shapes, scroll reveal animations, marquee, micro-interaction utilities, and design tokens for the funky theme.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom font families (Syne display, Space Grotesk body, Space Mono), funky color tokens (yellow-funky, coral-funky, charcoal, lime-funky, magenta-funky), custom shadows (funky offset shadows), border radii, and keyframe animations (float, blob-morph, marquee, spin-slow, wiggle).",
+  "frontend/src/hooks/useScrollAnimation.ts": "Custom React hooks for scroll-triggered visibility detection using IntersectionObserver and scroll position tracking.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query backend hooks (no backend queries needed for this static landing page).",
+  "frontend/src/components/AnimatedSection.tsx": "Wrapper component that uses IntersectionObserver to apply scroll-triggered entrance animations (reveal, reveal-left, reveal-right) with configurable delays.",
+  "frontend/src/components/DecorativeBlob.tsx": "Collection of decorative UI elements including animated gradient blobs, star shapes, dot accents, and zigzag SVG patterns for visual decoration.",
+  "frontend/src/components/Navigation.tsx": "Sticky navigation bar with scroll-based style changes (transparent to dark), active section tracking, mobile hamburger menu, and smooth scroll navigation.",
+  "frontend/src/components/HeroSection.tsx": "Full-viewport hero section with hero background image, animated headline/subheadline/CTA entrance, decorative blobs and stars, spinning rings, stats row, and scroll indicator.",
+  "frontend/src/components/FeaturesSection.tsx": "Six-card features grid with scroll-triggered animations, hover micro-interactions (lift + rotate), icon cards with color accents, and decorative elements.",
+  "frontend/src/components/AboutSection.tsx": "About section on dark charcoal background with asymmetric two-column layout, staggered value cards with offset positioning, and a floating badge.",
+  "frontend/src/components/ManifestoSection.tsx": "Manifesto section with four numbered principles displayed as interactive cards with hover reveal animations and color-coded accents.",
+  "frontend/src/components/MarqueeSection.tsx": "Infinite horizontal scrolling marquee banner on electric yellow background displaying funky keywords and decorative stars.",
+  "frontend/src/components/ContactSection.tsx": "Contact form section on dark background with name/email/message fields, funky styled inputs, and animated submit button with success state.",
+  "frontend/src/components/Footer.tsx": "Footer with brand logo, navigation links, social icons, CTA button, copyright, and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/App.tsx": "Main app component assembling all sections in order: Navigation, Hero, Marquee, Features, About, Manifesto, Marquee, Contact, Footer.",
+  "frontend/src/lib/utils.ts": "Utility function combining clsx and tailwind-merge for conditional className composition."
+}

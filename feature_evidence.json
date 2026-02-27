@@ -1,0 +1,87 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-apply-a-bold-funky-visual-theme-across-the-entire-site-use-a-vibrant-high-contrast-color-palette-e-g-electric-yellow-neon-coral-deep-charcoal-off-white-expressive-display-typography-with-personality-irregular-or-asymmetric-layout-sections-and-playful-decorative-elements-such-as-blobs-gradients-or-geometric-shapes-the-style-must-be-consistent-across-all-pages-and-components",
+      "featureTitle": "Apply a bold, funky visual theme across the entire site: use a vibrant, high-contrast color palette (e.g., electric yellow, neon coral, deep charcoal, off-white), expressive display typography with personality, irregular or asymmetric layout sections, and playful decorative elements such as blobs, gradients, or geometric shapes. The style must be consistent across all pages and components.",
+      "files": [
+        "frontend/src/components/DecorativeBlob.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-advanced-ux-patterns-including-smooth-scroll-triggered-entrance-animations-for-sections-and-cards-hover-micro-interactions-on-buttons-and-interactive-elements-scale-glow-or-color-shift-a-sticky-navigation-bar-that-changes-style-on-scroll-e-g-background-opacity-or-border-appears-and-clear-visual-feedback-on-all-interactive-controls",
+      "featureTitle": "Implement advanced UX patterns including: smooth scroll-triggered entrance animations for sections and cards, hover micro-interactions on buttons and interactive elements (scale, glow, or color shift), a sticky navigation bar that changes style on scroll (e.g., background opacity or border appears), and clear visual feedback on all interactive controls.",
+      "files": [
+        "frontend/src/components/AnimatedSection.tsx",
+        "frontend/src/components/Navigation.tsx",
+        "frontend/src/hooks/useScrollAnimation.ts",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-multi-section-landing-page-structure-with-a-full-viewport-hero-section-with-a-bold-headline-subheading-and-call-to-action-button-a-features-or-highlights-section-with-icon-cards-an-about-or-manifesto-section-and-a-footer-with-navigation-links",
+      "featureTitle": "Build a multi-section landing page structure with: a full-viewport hero section with a bold headline, subheading, and call-to-action button; a features or highlights section with icon cards; an about or manifesto section; and a footer with navigation links.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/AboutSection.tsx",
+        "frontend/src/components/FeaturesSection.tsx",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-generate-and-render-a-hero-background-illustration-and-a-logo-mark-as-static-assets-displayed-in-the-app-place-all-generated-images-in-frontend-public-assets-generated",
+      "featureTitle": "Generate and render a hero background illustration and a logo mark as static assets displayed in the app. Place all generated images in frontend/public/assets/generated.",
+      "files": [
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/components/Navigation.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
